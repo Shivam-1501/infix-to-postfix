@@ -1,4 +1,3 @@
-conversion logic, evaluation logic, and operator handling.
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
